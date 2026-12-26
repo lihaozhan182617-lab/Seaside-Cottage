@@ -6,7 +6,7 @@
 
 ## 两种版本
 
-- 网页版（计划发布地址，部署和在线验收待完成）：https://lihaozhan182617-lab.github.io/Seaside-Cottage/ 。使用支持 WebGPU 的新版桌面浏览器，保留原海岛 3D 体验；电脑中的审核网站、网页游戏以安全新标签页打开，不能冒充 Electron 内嵌浏览器；音乐库初始为空，由用户自行选取合法本地音频。
+- 网页版：[在线试玩海边小屋](https://lihaozhan182617-lab.github.io/Seaside-Cottage/)（GitHub Pages HTTPS 已发布；正式首页及 14 项关键资源 HTTP/MIME 与字节校验通过。完整 Chrome WebGPU 3D 实机独立复验因当前内存安全尚未完成，体验依设备和网络而异）。使用支持 WebGPU 的新版桌面浏览器，保留原海岛 3D 体验；电脑中的审核网站、网页游戏以安全新标签页打开，不能冒充 Electron 内嵌浏览器；音乐库初始为空，由用户自行选取合法本地音频。
 - Electron Windows 版：可[下载完整源码和预编译运行版](https://github.com/lihaozhan182617-lab/Seaside-Cottage/archive/refs/heads/main.zip)，从 main 分支下载完整目录或克隆后双击“开始游戏.cmd”或 start.cmd。首次联网校验并补齐固定官方 Electron 运行时，后续可本地运行；保留原内嵌电脑及音乐功能。
 - 两版同用唯一第一海岛房屋场景、公开安全素材，均不含私人歌单、角色视频、存档、账号或用户数据。
 ## 直接开始
