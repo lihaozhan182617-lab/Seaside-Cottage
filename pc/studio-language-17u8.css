@@ -1,0 +1,6 @@
+#pc[lang=en] #desktopTools #gameLauncher{flex-basis:104px}
+#pc[lang=en] #studioDock #leave{white-space:nowrap;min-width:0}
+#pc[lang=en] .game-window-titlebar small{flex:1 1 auto;white-space:normal;line-height:1.16;max-height:35px;overflow:hidden}
+#pc[lang=en] .game-window-titlebar button{padding:0 6px;min-width:30px;font-size:12px}
+#pc[lang=en] .game-card-actions button,#pc[lang=en] .game-clear-controls button{white-space:normal;overflow-wrap:anywhere}
+#pc[lang=en] .game-window-controls span,#pc[lang=en] .game-mode{overflow-wrap:anywhere}

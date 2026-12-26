@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>唱片室 · 海边小屋</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13" fill="#ffb466"/><circle cx="14" cy="14" r="4" fill="#181b1d"/><path d="M5 14a9 9 0 0 1 9-9m9 9a9 9 0 0 1-9 9" fill="none" stroke="#181b1d"/></svg><span id="brandLabel">唱片室</span> <small>R188</small></div>
+<nav><button id="library">音乐库</button><button id="now">正在播放</button><button id="queue"><span id="queueLabel">播放队列</span> <em></em></button></nav></header>
+<main>
+<section id="deck"><div id="sleeve"><div id="vinyl"></div><img id="cover" alt="专辑封面"></div>
+<div id="caption"><small id="status">待播放</small><h1></h1><p id="artist"></p></div>
+<div id="scrub"><input id="seek" type="range" value="0" step=".05" aria-label="进度"><div><time id="elapsed"></time><time id="length"></time></div></div>
+<div id="transport"><button data-key="shuffle" title="随机播放"></button><button data-key="previous" title="上一首"></button><button data-key="toggle" title="播放或暂停"></button><button data-key="next" title="下一首"></button><button data-key="repeat" title="循环模式"></button></div>
+<div id="volume"><button data-key="mute" title="静音"></button><input id="vol" type="range" value=".45" min="0" max="1" step=".01" aria-label="音量"><span></span><button data-key="stop" title="停止并抬臂"></button></div>
+</section>
+<section id="content">
+<div id="title"><h2></h2><span id="count"></span></div>
+<div id="filters"><label><span></span><input type="search" id="search" placeholder="搜索歌曲、艺术家或专辑"></label><select id="album" aria-label="按专辑筛选"><option id="allAlbums" value="">全部专辑</option></select></div>
+<div id="head"><span id="columnTrack">曲目</span><span id="columnAlbum">专辑</span><span id="columnDuration">时长</span></div>
+<div id="list"></div><div id="detail" hidden><small id="detailAlbumLabel" class="overline">专辑</small><p id="albumName"></p><p id="format"></p><div id="lyrics"></div>
+ <div id="upNext"><small id="upNextLabel" class="overline">接下来</small><div id="upRows"></div></div><button id="toQueue">查看播放队列　→</button></div>
+</section>
+</main><div id="toast" hidden></div>
+<script src="ui.js" type="module"></script></body></html>

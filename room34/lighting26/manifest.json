@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "method": "CPU Cycles DIFFUSE indirect-only / black world / six directional receiver lobes, 4 diffuse bounces",
+  "grid": [
+    5,
+    4,
+    6
+  ],
+  "min": [
+    0.22,
+    0.18,
+    -3.98
+  ],
+  "max": [
+    2.98,
+    2.42,
+    -0.22
+  ],
+  "order": "variant, group, cell (x fastest), lobe (+x,-x,+y,-y,+z,-z), RGB",
+  "groups": [
+    "window",
+    "ceiling",
+    "bed",
+    "desk"
+  ],
+  "ranges": [
+    [
+      2.7575769424438477,
+      1.370422601699829,
+      1.5596733093261719,
+      3.3766825199127197
+    ],
+    [
+      2.7317090034484863,
+      1.3876672983169556,
+      1.5444048643112183,
+      3.3752269744873047
+    ]
+  ],
+  "samples": 256,
+  "texelsPerLobe": 9,
+  "source": "24_ReferenceRealism.blend",
+  "sourceSHA256": "b710a9d3d12f7036d50091cff2c557509872482480e5414a1c3ce25c3f583ea3",
+  "sha256": "7524b86e8f90464fbdddb266715c551a083390bab111b76c33fac111041b3344",
+  "bytes": 34560,
+  "emptyCellsExtended": [
+    0,
+    5,
+    64,
+    84,
+    100,
+    104
+  ],
+  "blender": "5.3.1"
+}

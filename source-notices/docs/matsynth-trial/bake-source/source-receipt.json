@@ -1,0 +1,31 @@
+{
+  "commit": "43de6b6ff9ce85756360b4a750c2d28e41ec39f0",
+  "files": [
+    {
+      "upstream": "https://raw.githubusercontent.com/xirtus/Matsynth/43de6b6ff9ce85756360b4a750c2d28e41ec39f0/src/shaders/tools.wgsl",
+      "sha256": "6f088818c41632ddc57c854205c258cfc30367838b9ca706875eac6868309f6f",
+      "file": "tools.wgsl",
+      "bytes": 2466
+    },
+    {
+      "upstream": "https://raw.githubusercontent.com/xirtus/Matsynth/43de6b6ff9ce85756360b4a750c2d28e41ec39f0/src/shaders/solid.wgsl",
+      "sha256": "990d5ab114f9ebcede86c1b56dfb8e404e33fe2ae12176dfaf4afd29f6de300a",
+      "file": "solid.wgsl",
+      "bytes": 50943
+    },
+    {
+      "upstream": "https://raw.githubusercontent.com/xirtus/Matsynth/43de6b6ff9ce85756360b4a750c2d28e41ec39f0/src/shaders/earth.wgsl",
+      "sha256": "d3d708ec318c93ed886460525269d5738ce71e0bb6492968b671fd3f95945966",
+      "file": "earth.wgsl",
+      "bytes": 12921
+    },
+    {
+      "upstream": "https://raw.githubusercontent.com/xirtus/Matsynth/43de6b6ff9ce85756360b4a750c2d28e41ec39f0/LICENSE",
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "file": "LICENSE",
+      "bytes": 16727
+    }
+  ],
+  "license": "MPL-2.0",
+  "checkedUtc": "2026-12-26T08:40:32.8220928Z"
+}

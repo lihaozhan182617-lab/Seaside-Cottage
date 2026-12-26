@@ -1,0 +1,16 @@
+# Matsynth independent official WGSL bake draft
+
+Pinned upstream xirtus/Matsynth commit 43de6b6ff9ce85756360b4a750c2d28e41ec39f0. Source original exact bytes from official raw GitHub, SHA256 in source-receipt.json. MPL-2.0 LICENSE included; source kept separate, preserve SPDX. No Rust, no packages, no scan downloads or reference assets. Official Stone is split-face veneer microstructure, NOT Rust rock_face preset; official Earth Sandy is sandy soil, not Swash physics.
+
+CPU-only verification: node bake-lib.cjs; node --check bake-main.cjs. Synthetic fixture verifies encoder, raw finite checks and source SHA; not actual material evidence.
+
+Actual GPU command ONLY after lead grants exclusive token:
+PowerShell in work directory; run wrapper via trusted in-memory ScriptBlock (no system execution policy modification):
+$root="$HOME\Desktop\R188_Island\work\17U4_MatsynthTrial_Planning\official-wgsl"
+& ([ScriptBlock]::Create([IO.File]::ReadAllText("$root\run-bake.ps1"))) -RunId matsynth-bake-20261226a
+
+Reuses 17U3 existing electron.exe binary but does not load its application, files, userData or music; separate local file CSP, hidden/sandbox/context isolation, non-file request denied, permission denied, no external network forwarded. New unique output under run-ID. Power/RAM/disk/foreign-Island guard monitors every 5 seconds; initial AC/4GiB RAM/2.5GiB disk; only own process exits. Preserve any failures; no repeated ID or silent fallback. No visual change to 17U3 or prior versions.
+
+Case Sandy: 0.4m over 512², 0.78125mm/texel, p=(x,0,z), +Y world normal, deep/loose/film/wear/cover=0, saturation .08 static dry sandy sample. Stone: .25m over 512², .48828125mm/texel, local xy face z=.08, +Z normal, half=(.125,.125,.08), matter=25 official Stone, seed7, finished old-face, tint official linear (.30,.255,.20), burn/wet/wear=0. Not current Island physical inputs; use only as fixed microtexture swatches. Raw per texel 8 float32 little-endian interleaved linear RGB+roughness and GL tangent XYZ+height metres (Sandy projects world (nx,ny,nz) to GL tangent (nx,-nz,ny); Stone image row down y, tangent normal as returned). PNG albedo sRGB RGB, alpha opaque; normal-rough RGBA8 normal encoded in RGB linear, rough in alpha linear, no sRGB transform on that texture; height gray16 linear normalized (min/max metres recorded). Preserve raw F32 and per-file SHA, ranges mean, finite pixel and normal unit validation. PNG writer uses only Node builtins zlib CRC. No claim tileability: world-continuous sample, integrate finite region with original texture edge blend; no displacement/collision/physical alteration. 512² raw 8MiB each, temporary GPU output+readback 16MiB per material, sequential. Combined raw 16MiB+PNG ~5MiB uncompressed before compression, actual isolated Chrome profile may add tens to hundreds MiB; must keep disk reserve. Do not add generated outputs to source until separate visual A/B approves.
+
+Original source files left byte-identical. Adapter appended for compute entry point only. Report contains actual source and adapter hash, actual nonfallback adapter, validation compiler diagnostics, output SHA/byte size, stats, guard observations. All generated data absent until actual run.
