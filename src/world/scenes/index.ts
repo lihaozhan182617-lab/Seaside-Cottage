@@ -8,7 +8,7 @@ import { BEACH } from './beach.ts';
 import { LAGOON } from './lagoon.ts';
 import type { Scene, SceneId } from './types.ts';
 
-export const SCENES: readonly Scene[] = [ISLAND, BEACH, LAGOON];
+export const SCENES: readonly Scene[] = [ISLAND];
 
 export function sceneById(id: string | null | undefined): Scene {
   return SCENES.find((s) => s.id === id) ?? ISLAND;

@@ -74,7 +74,7 @@ export const STRINGS = {
   byGamepad: { de: 'Gamepad', en: 'Gamepad' },
   stepBack: { de: 'Pause, gibt die Maus frei; schließt, was offen ist', en: 'Pause, frees the mouse; closes what is open' },
   language: { de: 'Sprache', en: 'Language' },
-  pause: { de: 'Pause', en: 'Paused' },
+  pause: { de: 'Seaside Cottage · Pause', en: 'Seaside Cottage · Paused', zh: '海边小屋 · 暂停' },
   resume: { de: 'Weiter', en: 'Carry on' },
   resumeAgain: { de: 'Der Browser gibt die Maus erst nach einem Moment wieder her. Bitte noch einmal klicken.', en: 'The browser hands the mouse back only after a moment. Please click once more.' },
   pauseHint: { de: 'Ein Klick ins Bild geht weiter. Esc gibt die Maus frei.', en: 'A click into the picture carries on. Esc frees the mouse.' },
@@ -88,7 +88,7 @@ export const STRINGS = {
   cursorOff: { de: 'Cursor ausgeblendet. V zeigt ihn wieder.', en: 'Cursor hidden. V brings it back.' },
 
   tools: { de: 'Werkzeuge', en: 'Tools' },
-  loading: { de: 'Swash wird geladen', en: 'Loading Swash' },
+  loading: { de: 'Seaside Cottage wird geladen', en: 'Loading Seaside Cottage', zh: '正在加载海边小屋' },
   soundClick: { de: 'Klicken, um das Meer zu hören', en: 'Click to hear the sea' },
   soundTouch: { de: 'Tippen, um das Meer zu hören', en: 'Tap to hear the sea' },
 

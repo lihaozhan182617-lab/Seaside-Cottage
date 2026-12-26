@@ -107,7 +107,7 @@ export class Panel implements Page {
   private createGroup(id: GroupId, label: string, host: RowHost): Group {
     const { signal } = this.context;
     const listId = uniqueId('group'), tabId = uniqueId('tab');
-    const entries = Object.entries(DEFINITIONS).filter(([, def]) => def.group === id) as [SettingKey, SettingDef][];
+    const entries = Object.entries(DEFINITIONS).filter(([key, def]) => def.group === id && (key !== 'scene' || SETTINGS.scene.options.length > 1)) as [SettingKey, SettingDef][];
     const rows = entries.map(([key, def]) => {
       const row = this.createRow(key, def, host);
       row.element.classList.toggle('sw-row--advanced', Boolean(def.advanced));

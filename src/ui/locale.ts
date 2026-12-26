@@ -26,7 +26,7 @@ export function setRuntimeLanguage(next: Language): void {
   if (!validLanguage(next)) return;
   const changed = next !== language;
   language = next;
-  if (typeof document !== 'undefined') document.documentElement.lang = next;
+  if (typeof document !== 'undefined') { document.documentElement.lang = next; document.title = next === 'en' ? 'Seaside Cottage' : '海边小屋'; }
   // Same-origin (same running port) studio music window notification only. Not the durable Electron preference.
   try { storage()?.setItem(RUNTIME_LANGUAGE_KEY, next); } catch { /* disabled/private browser storage */ }
   if (!changed) return;

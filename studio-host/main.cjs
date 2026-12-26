@@ -15,7 +15,7 @@ let gameCenter=null,lastGuestClose=Promise.resolve(true);
 function allowed(url){const id=gameCenter?.activeId();return id?gamePolicy.gameURL(id,url):sitePolicy.allowed(url)}
 function requestAllowed(url,type,origin){const id=gameCenter?.activeId();return id?gamePolicy.gameResource(id,url,type):sitePolicy.requestAllowed(url,type,origin)}
 const profile=require('./world-profile.cjs').resolveProfile();
-app.setPath('userData',profile.userData);app.setPath('sessionData',profile.userData);
+app.setPath('userData',profile.userData);app.setPath('sessionData',profile.userData);app.setName('Seaside Cottage');
 if(!app.requestSingleInstanceLock()){app.exit(0);process.exit(0)}
 let win,view,origin,guest,shown=false
 const suspended=new Map()
@@ -201,7 +201,7 @@ app.whenReady().then(async()=>{
   if(cancel&&d.resourceType==='mainFrame'&&view&&!view.webContents.isDestroyed()&&d.webContentsId===view.webContents.id){if(gameCenter?.activeId())gameCenter.failed(view,generation);else send({blocked:true})}
   cb({cancel})
  })
- win=new BrowserWindow({width:1440,height:900,minWidth:900,minHeight:600,show:true,autoHideMenuBar:true,backgroundColor:'#182431',webPreferences:{preload:path.join(__dirname,'preload.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false,backgroundThrottling:true}})
+ win=new BrowserWindow({title:'海边小屋',width:1440,height:900,minWidth:900,minHeight:600,show:true,autoHideMenuBar:true,backgroundColor:'#182431',webPreferences:{preload:path.join(__dirname,'preload.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false,backgroundThrottling:true}})
  gameCenter=createCenter({store:createStore(profile),qa:false,getView:()=>view,shown:()=>shown,
   disposeGuest:()=>{if(view&&!view.webContents.isDestroyed()&&!gameCenter.activeId()){
     const h=view.webContents.navigationHistory,entries=h.getAllEntries().map(({url,title})=>({url,title}));

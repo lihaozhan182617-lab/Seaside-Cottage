@@ -1,0 +1,116 @@
+{
+  "sites": [
+    {
+      "id": "wikipedia",
+      "name": "维基百科",
+      "url": "https://www.wikipedia.org/",
+      "desktop": false,
+      "requiresLogin": false
+    },
+    {
+      "id": "mdn",
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/zh-CN/",
+      "desktop": false,
+      "requiresLogin": false
+    },
+    {
+      "id": "threejs",
+      "name": "Three.js",
+      "url": "https://threejs.org/",
+      "desktop": false,
+      "requiresLogin": false
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "url": "https://www.douyin.com/",
+      "desktop": true,
+      "requiresLogin": false,
+      "desktopOrder": 7
+    },
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩",
+      "url": "https://www.bilibili.com/",
+      "desktop": true,
+      "requiresLogin": false,
+      "desktopOrder": 0
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "url": "https://www.xiaohongshu.com/explore",
+      "desktop": true,
+      "requiresLogin": false,
+      "desktopOrder": 1
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "url": "https://www.zhihu.com/",
+      "desktop": true,
+      "requiresLogin": true,
+      "desktopOrder": 2
+    },
+    {
+      "id": "douban",
+      "name": "豆瓣",
+      "url": "https://www.douban.com/",
+      "desktop": true,
+      "requiresLogin": false,
+      "desktopOrder": 3
+    },
+    {
+      "id": "netease-cloud",
+      "name": "网易云音乐",
+      "url": "https://music.163.com/",
+      "desktop": true,
+      "requiresLogin": false,
+      "desktopOrder": 4
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "url": "https://www.doubao.com/chat/",
+      "desktop": true,
+      "requiresLogin": false,
+      "desktopOrder": 5
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "url": "https://www.baidu.com/",
+      "desktop": true,
+      "requiresLogin": false,
+      "desktopOrder": 8
+    }
+  ],
+  "games": [
+    {
+      "id": "minecraft-classic",
+      "name": "Minecraft Classic（我的世界：经典版）",
+      "url": "https://classic.minecraft.net/"
+    },
+    {
+      "id": "townscaper",
+      "name": "Townscaper（城镇建造）",
+      "url": "https://rawfury.com/playtownscaper/"
+    },
+    {
+      "id": "dustwake",
+      "name": "Dustwake（尘迹，暂译）",
+      "url": "https://ammosu.github.io/dustwake/"
+    },
+    {
+      "id": "rimefall",
+      "name": "Rimefall（霜降，暂译）",
+      "url": "https://ammosu.github.io/rimefall/"
+    },
+    {
+      "id": "rolling-start",
+      "name": "Rolling Start（滚动起跑，暂译）",
+      "url": "https://takjohn.github.io/rolling-start/"
+    }
+  ]
+}

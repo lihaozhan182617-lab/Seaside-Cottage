@@ -6,7 +6,7 @@ import { tr, onLanguageChange } from '../../ui/locale.ts';
 export type MatsynthTrialSurface = {albedo:Texture; normalRough:Texture; meanLinear:Vector3; mix:ReturnType<typeof uniform>};
 export type MatsynthTrialMaps = {rock:MatsynthTrialSurface; sand:MatsynthTrialSurface};
 const mix=uniform(0);
-const base='/assets/matsynth-trial/';
+const base='./assets/matsynth-trial/';
 const commit='43de6b6ff9ce85756360b4a750c2d28e41ec39f0';
 const hex=(v:unknown)=>typeof v==='string'&&/^[a-f0-9]{64}$/.test(v);
 let ready: MatsynthTrialMaps|null=null, failure:string|null=null, loading:Promise<void>|null=null;

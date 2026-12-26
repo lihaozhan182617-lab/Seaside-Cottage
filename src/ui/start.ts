@@ -54,7 +54,7 @@ export class StartScreen {
     this.glass = new Glass(definitions, { radius: 28, className: 'sw-start__glass' });
     const card = h('div', { class: 'sw-start__mark' }, this.glass.element,
       h('div', { class: 'sw-start__body' },
-        h('div', { class: 'sw-start__word' }, wordmark(), waterline(), this.outer),
+        h('div', { class: 'sw-start__word' }, wordmark(context.language), waterline(), this.outer),
         h('div', { class: 'sw-start__status' }, h('span', { class: 'sw-start__dot' }), this.label, this.percent)));
     // The rim of the glass wants its size once; the card has a fixed width and a height that follows its content.
     const size = new ResizeObserver(() => this.glass.resize(card.offsetWidth, card.offsetHeight, false));

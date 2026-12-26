@@ -6,14 +6,34 @@ import {attachTurntable} from './music/turntable.js';
 import {MusicController} from './music/controller.js';
 export async function installStudio(app,room,motion){
  const bridge=window.studio;
- if(!bridge||!window.pc)return null; // Plain web keeps all Stage 08 interactions.
- const music=new MusicController(await bridge.library());
+ const native=!!(bridge&&window.pc);
+ if(!native&&(bridge||window.pc))return null; // Never impersonate a partial Electron bridge.
+ const music=new MusicController(native?await bridge.library():[]);
  const deck=attachTurntable(room.model,room.model,music);
  motion.externalRecord=true;
- music.open=()=>bridge.send('show');
- music.listeners.add(state=>{motion.state.Record=state.want;bridge.send('state',state)});
- bridge.command((k,v)=>{if(k==='sync')music.notify();else music.command(k,v)});
- const pc=computer({camera:app.view.camera,lcd:room.lcd,seatPoint:()=>motion.chairPosition(true),
+ let webMusic,desktopFactory,pc;
+ if(native){
+   music.open=()=>bridge.send('show');
+   bridge.command((k,v)=>{if(k==='sync')music.notify();else music.command(k,v)});
+ }else{
+   // Browser file selection is local to this page, never a library scan or remote audio.
+   const {createWebMusic,createWebDesktop}=await import('./web/browser-studio.js');
+   music.startOnGesture=true;
+   let roomLocked=false;
+   webMusic=createWebMusic(music,{
+     onOpen(){
+       roomLocked=!pc?.active;
+       if(roomLocked){app.setRoomPanelOpen(true);if(document.pointerLockElement)document.exitPointerLock()}
+     },
+     onClose(){
+       if(roomLocked){roomLocked=false;app.setRoomPanelOpen(false);if(app.controls&&!app.inputBlocked())app.controls.paused=false;app.view.post.cut()}
+     }
+   });
+   music.open=()=>webMusic.open(pc?.active===true);
+   desktopFactory=leave=>createWebDesktop(leave,()=>music.open());
+ }
+ music.listeners.add(state=>{motion.state.Record=state.want;if(native)bridge.send('state',state)});
+ pc=computer({camera:app.view.camera,lcd:room.lcd,seatPoint:()=>motion.chairPosition(true),desktopFactory,
    requestChair:out=>motion.setChair(out,app.visitorInRoom()),chairPhase:()=>motion.phase.Roll,chairOut:()=>motion.state.Roll,
    clearEye:p=>motion.physics.isInterior(p.x,p.y,p.z)&&!motion.physics.hitVisitor({x:p.x,y:p.y-.025,z:p.z,radius:.035,height:.05}),
    onBlocked:()=>app.announceRoom(tr('请先站到椅子侧边，留出座椅活动空间','Stand beside the chair to leave room for it to move')),onEnter(){
@@ -35,7 +55,7 @@ export async function installStudio(app,room,motion){
  for(const [a,k] of Object.entries({play:'play',pause:'pause',nexttrack:'next',previoustrack:'previous',stop:'stop'})){
   try{navigator.mediaSession.setActionHandler(a,()=>music.command(k))}catch{}
  }
- window.addEventListener('pagehide',()=>{clearInterval(bg);deck.dispose();music.dispose()},{once:true});
+ window.addEventListener('pagehide',()=>{clearInterval(bg);deck.dispose();music.dispose();webMusic?.dispose()},{once:true});
  music.notify();
  return {pc,music,deck,part,act,tick(dt){deck.tick(dt);pc.tick(dt)},prompt(k){return k==='computer'?tr("左键 / Shift+E：使用电脑 · E：显示器电源",'Click / Shift+E: use computer · E: monitor power'):deck.prompt(k)}};
 }

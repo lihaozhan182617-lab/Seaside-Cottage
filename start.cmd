@@ -24,7 +24,7 @@ echo Please finish or safely recover your local build before opening R188.
 pause
 exit /b 2
 :missing
-echo R188 Island files missing. Download and extract the entire repository.
+echo Seaside Cottage files missing. Download and extract the entire repository.
 pause
 exit /b 1
 :runtimeerror

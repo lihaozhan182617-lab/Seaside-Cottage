@@ -56,7 +56,7 @@ const loose:Placement[] = [
  {kind:'stone',x:5,z:1.15,size:.20}
 ];
 export const ISLAND:Scene={
- id:'island',name:{de:'Private Insel',en:'R188 Private Island'},blurb:{de:'Insel A mit Strandphysik',en:'Approved Island A · unified shore and ocean'},
+ id:'island',name:{de:'Seaside Cottage',en:'Seaside Cottage',zh:'海边小屋'},blurb:{de:'Insel mit Haus, Strand und Ozean',en:'An island cottage with a continuous beach and ocean',zh:'拥有小屋、连续沙滩与海洋的岛屿'},
  terrain,shelter,layout:(ground)=>loose.filter(p=>ground(p.x,p.z)>-.7),view:{eye:[-3.480313169806236,3.04,9.808160659982975],target:[-3.220313169806236,2.34,7.288160659982975]},
  // Synthetic south-latitude sky orientation: noon at 12.44 reproduces the original room reference direction.
  sky:{latitude:-21.7,noon:12,south:90},reach:230,top:6,farMap:map,distantSurf:1

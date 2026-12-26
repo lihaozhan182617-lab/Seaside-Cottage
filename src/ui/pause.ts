@@ -61,8 +61,8 @@ export class PauseMenu {
     }));
     const hint = h('p', { class: 'sw-pause__hint' }, say(STRINGS.pauseHint));
     // The place: choosing the other one loads the page anew for it (main.ts).
-    const place = new Choice('scene', SETTINGS.scene, { ...context, scrub: () => undefined, scrollable: () => false }).element;
-    place.classList.add('sw-pause__place');
+    const place = SETTINGS.scene.options.length > 1 ? new Choice('scene', SETTINGS.scene, { ...context, scrub: () => undefined, scrollable: () => false }).element : null;
+    place?.classList.add('sw-pause__place');
     this.card.append(this.glass.element, h('div', { class: 'sw-pause__content' }, h('div', { class: 'sw-pause__top' }, title, languageSwitch(context)), this.resumeButton, list, place, this.note, hint));
     this.element = h('div', { class: 'sw-pause', hidden: true }, this.card);
     // A click beside the glass goes on as well, as in games: the picture is right there.

@@ -5,7 +5,7 @@
  *   ?quality=low|medium|high|ultra  quality for this visit instead of the setting, for tests.
  *   ?ui  ?ui=0                      with or without the interface (start screen, dock, tool ring, notes).
  *                                   Default with, except under automation (navigator.webdriver).
- *   ?scene=beach|lagoon             the place for this visit instead of the setting (world/scenes).
+ *   ?scene=island                   only the cottage island is offered; legacy scene names also resolve to it.
  *   ?lang=zh|en                     language of the interface for this visit. Otherwise Chinese, or the language the
  *                                   visitor chose in the switch of the settings or the pause menu, which is remembered.
  *   ?still                          no controls: the camera stays where it is put.

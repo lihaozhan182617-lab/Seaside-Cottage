@@ -1,4 +1,10 @@
-export const defaultCover='/music/default.svg'
+// Both a bundled /assets/ module and the standalone /music/ module are one directory below the game root.
+// Keep the URL resolution independent of the document path (including a Pages project subdirectory).
+export function resolveDefaultCover(moduleUrl=import.meta.url){
+ try{return new URL('../music/default.svg',moduleUrl).href}
+ catch{return './music/default.svg'} // Node data-URL model tests: no document needed.
+}
+export const defaultCover=resolveDefaultCover()
 
 export class MusicController {
  constructor(tracks,audio=new Audio()){
@@ -64,7 +70,7 @@ export class MusicController {
  play(){
   if(!this.current)return
   this.error='';this.lifted=false;this.want=true;this.notify()
-  if(this.arm===0)this.start()
+  if(this.arm===0||this.startOnGesture===true)this.start()
  }
  start(){
   const a=this.audio,t=this.current
@@ -82,7 +88,7 @@ export class MusicController {
  tick(dt){
   const old=this.arm
   this.arm=Math.max(0,Math.min(1,this.arm+(this.lifted?1:-1)*dt/.72))
-  if(old>0&&this.arm===0&&this.want)this.start()
+  if(old>0&&this.arm===0&&this.want&&this.startOnGesture!==true)this.start()
  }
  select(index,remember=true){
   if(!Number.isInteger(index)||index<0||index>=this.queue.length)return

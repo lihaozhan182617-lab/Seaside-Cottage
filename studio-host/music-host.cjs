@@ -37,7 +37,7 @@ module.exports=function install(room,origin,testing){
  let player=null
  function open(){
   if(player){if(player.isMinimized())player.restore();if(!testing){player.show();player.focus()}return}
-  player=new BrowserWindow({title:'唱片室 · R188',width:1080,height:740,minWidth:780,minHeight:570,show:!testing,
+  player=new BrowserWindow({title:'唱片室 · 海边小屋',width:1080,height:740,minWidth:780,minHeight:570,show:!testing,
    autoHideMenuBar:true,backgroundColor:'#121617',webPreferences:{offscreen:testing,preload:path.join(__dirname,'preload.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false,backgroundThrottling:!testing}})
   if(testing){player.webContents.setFrameRate(30);player.webContents.on('paint',()=>{})}
   player.removeMenu()

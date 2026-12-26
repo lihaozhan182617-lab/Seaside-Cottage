@@ -9,10 +9,10 @@ const gameGlyph='<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradie
 const domesticDesktopIds=new Set(['douyin','bilibili','xiaohongshu','zhihu','douban','netease-cloud','doubao','deepseek','baidu','4399'])
 export function createDesktop(leave){
  const link=document.createElement('link')
- link.rel='stylesheet';link.href='../pc/desktop.css';document.head.append(link)
- const launchpadStyle=document.createElement('link');launchpadStyle.rel='stylesheet';launchpadStyle.href='../pc/desktop-games-17u5.css';document.head.append(launchpadStyle)
- const coverStyle=document.createElement('link');coverStyle.rel='stylesheet';coverStyle.href='../pc/neutral-game-cards-share.css';document.head.append(coverStyle)
- const languageStyle=document.createElement('link');languageStyle.rel='stylesheet';languageStyle.href='../pc/studio-language-17u8.css';document.head.append(languageStyle); 
+ link.rel='stylesheet';link.href='./pc/desktop.css';document.head.append(link)
+ const launchpadStyle=document.createElement('link');launchpadStyle.rel='stylesheet';launchpadStyle.href='./pc/desktop-games-17u5.css';document.head.append(launchpadStyle)
+ const coverStyle=document.createElement('link');coverStyle.rel='stylesheet';coverStyle.href='./pc/neutral-game-cards-share.css';document.head.append(coverStyle)
+ const languageStyle=document.createElement('link');languageStyle.rel='stylesheet';languageStyle.href='./pc/studio-language-17u8.css';document.head.append(languageStyle); 
  const root=document.createElement('div')
  root.id='pc';root.hidden=true;document.body.append(root)
  root.setAttribute('role','dialog');root.setAttribute('aria-modal','true');root.setAttribute('aria-label',L('房间电脑'));root.tabIndex=-1

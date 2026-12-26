@@ -1,11 +1,19 @@
-# R188 Island · 可编辑完整项目 / Windows 运行版
-R188 Island 是第一人称 3D 海岛和房间体验，使用同一个 WebGPU 世界、Swash 真实水沙物理、Bottle Sea 海面视觉和 Tidewater 船艇浮力/钓鱼系统。
+# 海边小屋 / Seaside Cottage · 可编辑完整项目 / Windows 运行版
+海边小屋（Seaside Cottage）是第一人称 3D 海岛和房间体验，使用同一个 WebGPU 世界、Swash 真实水沙物理、Bottle Sea 海面视觉和 Tidewater 船艇浮力/钓鱼系统。
 
+## 场景
+- 只进入原第一场景（海边小屋与岛屿、沙滩、海湾、连续海洋）；不再提供独立 Beach / Lagoon 场景切换。
+
+## 两种版本
+
+- 网页版（计划发布地址，部署和在线验收待完成）：https://lihaozhan182617-lab.github.io/Seaside-Cottage/ 。使用支持 WebGPU 的新版桌面浏览器，保留原海岛 3D 体验；电脑中的审核网站、网页游戏以安全新标签页打开，不能冒充 Electron 内嵌浏览器；音乐库初始为空，由用户自行选取合法本地音频。
+- Electron Windows 版：可[下载完整源码和预编译运行版](https://github.com/lihaozhan182617-lab/Seaside-Cottage/archive/refs/heads/main.zip)，从 main 分支下载完整目录或克隆后双击“开始游戏.cmd”或 start.cmd。首次联网校验并补齐固定官方 Electron 运行时，后续可本地运行；保留原内嵌电脑及音乐功能。
+- 两版同用唯一第一海岛房屋场景、公开安全素材，均不含私人歌单、角色视频、存档、账号或用户数据。
 ## 直接开始
 - Windows 10/11 x64；建议较新显卡驱动、支持 WebGPU 的 GPU、充足内存与硬盘空间。
 - 在 GitHub 点击 Code → Download ZIP，完整解压整个仓库（或使用 git clone），双击根目录 start.cmd 或 开始游戏.cmd。不要从压缩预览运行，也不要只复制一个启动文件。
 - 仓库保留完整源码、预编译 dist、固定依赖及 Electron 其余 72 个运行文件；唯一未存入 Git 的大文件为 electron.exe。首次启动需联网从 Electron 官方固定版本 45.8.2 ZIP 下载，校验 ZIP 和 exe 的 SHA256 后仅补齐 exe。之后可离线运行本地工程，无需另装 Node.js 或 Blender；网站和网页游戏仍需网络。
-- 如果 Windows SmartScreen 提示，应先确认文件来自你信任的 R188 Island 发布者及相符 SHA；不要关闭安全保护。
+- 如果 Windows SmartScreen 提示，应先确认文件来自你信任的 海边小屋发布者及相符 SHA；不要关闭安全保护。
 
 ## 海岛体验
 - 默认简体中文；在游戏设置选择「中文 / English」，自己的游戏UI与实物告示牌跟随语言，第三方网站、网页游戏、歌曲名称与艺术家保持原样。

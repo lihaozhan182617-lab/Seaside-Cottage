@@ -3,7 +3,7 @@
   "version": "17.8.0",
   "private": true,
   "type": "module",
-  "description": "R188 Island editable WebGPU project; upstream components retain their stated licenses",
+  "description": "Seaside Cottage (海边小屋) editable WebGPU project; upstream components retain their stated licenses",
   "license": "UNLICENSED",
   "scripts": {
     "build": "build.cmd",

@@ -142,7 +142,7 @@ window.onkeydown=e=>{
 
 function applyLanguage(){
  document.documentElement.lang=currentLanguage()==='en'?'en':'zh-CN';
- document.title=L('唱片室')+' · R188';
+ document.title=L('唱片室')+' · '+(currentLanguage()==='en'?'Seaside Cottage':'海边小屋');
  for(const [id,z] of Object.entries({brandLabel:'唱片室',library:'音乐库',now:'正在播放',queueLabel:'播放队列',allAlbums:'全部专辑',columnTrack:'曲目',columnAlbum:'专辑',columnDuration:'时长',detailAlbumLabel:'专辑',upNextLabel:'接下来',toQueue:'查看播放队列　→'}))$('#'+id).textContent=L(z);
  $('#cover').alt=L('专辑封面');$('#seek').setAttribute('aria-label',L('进度'));$('#vol').setAttribute('aria-label',L('音量'));
  $('#search').placeholder=L('搜索歌曲、艺术家或专辑');$('#search').setAttribute('aria-label',L('搜索歌曲、艺术家或专辑'));$('#album').setAttribute('aria-label',L('按专辑筛选'));

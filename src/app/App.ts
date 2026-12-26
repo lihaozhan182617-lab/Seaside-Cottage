@@ -325,7 +325,7 @@ export class App {
       app.roomPhysics=installRoomPhysics(physics,app.room.model,app.room.collisionDef,roomMatrixFromLayout(world.scene.authored.layout));
       app.roomGuide=new RoomGuide(app.roomPhysics,physics);
       app.roomMotion=installRoomMotion(app.room.model,app.roomPhysics,{onVisualState:(state,phase,dt)=>app.room!.setRoomState(state,phase,dt),onMoved:()=>view.post.cut()});
-      if('studio' in window){const {installStudio}=await import('../studio/island.ts');app.studio=await installStudio(app,app.room,app.roomMotion);}
+      {const {installStudio}=await import('../studio/island.ts');app.studio=await installStudio(app,app.room,app.roomMotion);}
       const shadows=view.roomShadows=new RoomShadowRig(world.pool);
       shadows.mount(app.room.model,'room34');shadows.mount(app.house.root,'exterior');
       view.roomVisibility=new RoomVisibility(app.room.model,()=>app.roomMotion!.phase.Door);

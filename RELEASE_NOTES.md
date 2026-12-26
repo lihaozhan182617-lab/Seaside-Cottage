@@ -1,4 +1,4 @@
-# R188 Island 17U8 — Windows x64 发行说明
+# 海边小屋 / Seaside Cottage 17U8 — Windows x64 发行说明
 
 公开安全完整版：原创2D星礼物替代私有角色，沿用同一实物开关、状态和F6逻辑；无私有礼物媒体。
 

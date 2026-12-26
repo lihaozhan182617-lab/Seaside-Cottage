@@ -1,5 +1,6 @@
 import {tr} from '../../ui/locale.ts';
 import * as T from 'three/webgpu'
+import {defaultCover} from './controller.js'
 
 export function attachTurntable(root,world,music){
  const platter=root.getObjectByName('Platter'),arm=root.getObjectByName('ToneArm')
@@ -46,7 +47,7 @@ export function attachTurntable(root,world,music){
    })
    applied=t.id;artistCover=t.cover
   }
-  img.onerror=()=>{if(requested===t.id&&t.id!==0&&!img.src.endsWith('default.svg'))img.src='/music/default.svg'}
+  img.onerror=()=>{if(requested===t.id&&t.id!==0&&img.src!==defaultCover&&!img.src.endsWith('/default.svg')){img.onerror=null;img.src=defaultCover}}
   img.src=t.cover
  }
  music.listeners.add(setCover);setCover()

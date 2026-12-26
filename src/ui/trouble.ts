@@ -19,8 +19,8 @@ const CASES: Record<TroubleKind, Case> = {
   'webgpu-missing': {
     title: { de: 'Dieser Browser kann den Strand nicht zeichnen', en: 'This browser cannot draw the beach' },
     text: {
-      de: 'Swash berechnet Wasser, Sand und Licht live auf der Grafikkarte. Dafür braucht der Browser WebGPU, und das fehlt hier oder ist abgeschaltet.',
-      en: 'Swash computes water, sand and light live on the graphics card. The browser needs WebGPU for that, and it is missing or switched off here.',
+      de: 'Seaside Cottage berechnet Wasser, Sand und Licht live auf der Grafikkarte. Dafür braucht der Browser WebGPU, und das fehlt hier oder ist abgeschaltet.',
+      en: 'Seaside Cottage computes water, sand and light live on the graphics card. The browser needs WebGPU for that, and it is missing or switched off here.', zh: '海边小屋实时调用显卡计算水体、沙滩与光照，需要 WebGPU；当前浏览器缺少该功能或尚未启用。',
     },
     steps: [
       { de: 'Diese Seite in einer aktuellen Version von Chrome oder Edge öffnen, am besten auf einem Computer.', en: 'Open this page in a current version of Chrome or Edge, ideally on a computer.' },
@@ -48,7 +48,7 @@ const CASES: Record<TroubleKind, Case> = {
     },
     steps: [
       { de: 'Hat der Computer zwei Grafikkarten: den Browser in den Grafikeinstellungen von Windows auf „Hohe Leistung“ stellen.', en: 'If the computer has two graphics cards, set the browser to “High performance” in the graphics settings of Windows.' },
-      { de: 'Sonst Swash auf einem neueren Computer öffnen.', en: 'Otherwise open Swash on a newer computer.' },
+      { de: 'Sonst Seaside Cottage auf einem neueren Computer öffnen.', en: 'Otherwise open Seaside Cottage on a newer computer.', zh: '否则请在较新的电脑上打开海边小屋。' },
     ],
     buttons: [RELOAD, COPY],
   },
@@ -65,12 +65,12 @@ const CASES: Record<TroubleKind, Case> = {
   crashed: {
     title: { de: 'Beim letzten Laden ist die Grafik abgestürzt', en: 'The graphics crashed during the last load' },
     text: {
-      de: 'Swash ist beim letzten Mal nicht fertig geladen worden. Meist sind dann der Browser oder der Grafiktreiber abgestürzt, oft wegen eines alten Treibers. Damit das nicht gleich wieder passiert, wartet Swash diesmal auf einen Klick.',
-      en: 'Swash did not finish loading last time. Usually the browser or the graphics driver crashed, often because of an old driver. So that it does not happen again right away, Swash waits for a click this time.',
+      de: 'Seaside Cottage ist beim letzten Mal nicht fertig geladen worden. Meist sind dann der Browser oder der Grafiktreiber abgestürzt, oft wegen eines alten Treibers. Damit das nicht gleich wieder passiert, wartet Seaside Cottage diesmal auf einen Klick.',
+      en: 'Seaside Cottage did not finish loading last time. Usually the browser or the graphics driver crashed, often because of an old driver. So that it does not happen again right away, this game waits for a click this time.', zh: '海边小屋上次未完成加载，通常因浏览器或显卡驱动崩溃，可能由旧驱动引起。本次等待点击再启动，以避免立即再次崩溃。',
     },
     steps: [
       { de: 'Den Treiber der Grafikkarte auf die neueste Version bringen (von NVIDIA, AMD oder Intel) und den Computer neu starten.', en: 'Update the graphics driver to the latest version (from NVIDIA, AMD or Intel) and restart the computer.' },
-      { de: 'Dann Swash mit niedriger Qualität laden. Höher stellen lässt sie sich später in den Einstellungen.', en: 'Then load Swash with low quality. It can be raised later in the settings.' },
+      { de: 'Dann Seaside Cottage mit niedriger Qualität laden. Höher stellen lässt sie sich später in den Einstellungen.', en: 'Then load Seaside Cottage with low quality. It can be raised later in the settings.', zh: '随后以低画质加载海边小屋，需要时可在设置中调高画质。' },
     ],
     buttons: [
       { label: { de: 'Mit niedriger Qualität laden', en: 'Load with low quality' }, icon: 'tune', run: 'lower' },
@@ -78,7 +78,7 @@ const CASES: Record<TroubleKind, Case> = {
     ],
   },
   failed: {
-    title: { de: 'Swash konnte nicht starten', en: 'Swash could not start' },
+    title: { de: 'Seaside Cottage konnte nicht starten', en: 'Seaside Cottage could not start', zh: '海边小屋无法启动' },
     text: { de: 'Beim Aufbau des Strandes ist ein Fehler aufgetreten.', en: 'Something went wrong while the beach was being built.' },
     steps: [{ de: 'Neu laden. Bleibt der Fehler, den Browser aktualisieren und neu starten.', en: 'Reload. If the error stays, update the browser and restart it.' }],
     buttons: [RELOAD],
@@ -114,7 +114,7 @@ export class TroubleScreen {
     });
     this.element = h('div', { class: 'sw-trouble', role: 'alertdialog', 'aria-modal': 'true', tabindex: -1, 'aria-labelledby': title, 'aria-describedby': text },
       h('div', { class: 'sw-trouble__page' },
-        h('div', { class: 'sw-trouble__mark' }, wordmark(), waterline()),
+        h('div', { class: 'sw-trouble__mark' }, wordmark(context.language), waterline()),
         h('h1', { class: 'sw-trouble__title', id: title }, context.text(content.title)),
         h('p', { class: 'sw-trouble__text', id: text }, context.text(content.text)),
         steps.length > 1 ? h('ol', { class: 'sw-trouble__steps' }, ...steps.map((step) => h('li', {}, step))) : h('p', { class: 'sw-trouble__steps' }, steps[0]),

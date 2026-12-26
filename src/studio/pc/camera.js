@@ -4,7 +4,7 @@ import {createDesktop} from './desktop.js'
 // One original scene camera. While the PC is active its real walker remains
 // parked at the validated approach position; the first-person eye is animated
 // to the existing chair. Saves and world input are locked until it has returned.
-export function computer({camera,lcd,seatPoint,requestChair,chairPhase,chairOut,clearEye,onEnter,onLeave,onBlocked}){
+export function computer({camera,lcd,seatPoint,requestChair,chairPhase,chairOut,clearEye,onEnter,onLeave,onBlocked,desktopFactory=createDesktop}){
  lcd.updateWorldMatrix(true,false)
  const box=new T.Box3().setFromObject(lcd,true)
  const center=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3())
@@ -17,7 +17,7 @@ export function computer({camera,lcd,seatPoint,requestChair,chairPhase,chairOut,
  const aim=camera.clone(false);aim.position.copy(end);aim.lookAt(center)
  const saved={position:new T.Vector3(),quaternion:new T.Quaternion(),fov:camera.fov}
  const raised=new T.Vector3();let phase='room',progress=0
- const desktop=createDesktop(leave)
+ const desktop=desktopFactory(leave)
  function fit(){
   const w=Math.min(innerWidth*.92,innerHeight*.91*size.z/height),h=w*height/size.z
   desktop.fit((innerWidth-w)/2,(innerHeight-h)/2,w,h)
