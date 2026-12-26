@@ -1,0 +1,50 @@
+/* 17U5: separate local desktop launchpad. The original 17U4 desktop.css, brand icons,
+   dock, windows, native aperture and compressed asset stream are intentionally retained. */
+#pc #desktopLaunchpad {
+ position:absolute;left:1.8%;top:4%;width:min(96.4%,760px);max-height:calc(96% - 48px);
+ overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:2px 4px 6px 0;
+}
+#pc #desktopTools{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 8px;margin:0 0 10px}
+#pc #desktopTools #shortcut,#pc #desktopTools #gameLauncher{
+ position:static;flex:0 1 86px;max-width:100%;min-width:0;line-height:1.25;
+}
+#pc #desktopTools #gameLauncher span{overflow-wrap:anywhere}
+#pc #desktopShortcutGroups{
+ display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:10px;
+}
+#pc #desktopShortcutGroups section{
+ min-width:0;padding:8px;border:1px solid #ffffff29;border-radius:12px;background:#0b2e4338;
+}
+#pc #desktopShortcutGroups h2{
+ text-align:left;font-size:12px;line-height:1.2;letter-spacing:.06em;margin:0 0 8px;
+ color:#f2fbff;text-shadow:0 1px 3px #102638;font-weight:600;
+}
+#pc #siteShortcuts,#pc #desktopGameShortcuts{
+ position:static;width:auto;max-height:none;overflow:visible;align-content:start;
+ display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,70px),1fr));gap:5px 6px;padding:0;
+}
+#pc #desktopGames #desktopGameShortcuts{
+ grid-template-columns:repeat(auto-fill,minmax(min(100%,98px),1fr));gap:6px;
+}
+#pc #siteShortcuts .siteShortcut{max-width:none}
+#pc #desktopGameShortcuts .desktop-game-shortcut{
+ display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;
+ min-width:0;padding:7px 3px 5px;text-align:center;line-height:1.25;text-shadow:0 1px 3px #102638;
+}
+#pc #desktopGameShortcuts .desktop-game-shortcut:hover,#pc #desktopGameShortcuts .desktop-game-shortcut:focus-visible{
+ background:#edfaff33;box-shadow:inset 0 0 0 1px #fff5;
+}
+#pc .desktop-game-icon{
+ display:grid;place-items:center;width:42px;height:42px;max-width:100%;flex:none;
+ border-radius:9px;color:#f9fff6;box-shadow:0 3px 10px #11263844,inset 0 0 0 1px #ffffff33;
+}
+#pc .desktop-game-icon svg{width:36px;max-width:100%;height:auto}
+#pc .desktop-game-name{
+ display:block;font-size:12px;max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;
+}
+#pc .desktop-game-mode{
+ display:block;font-size:10px;line-height:1.2;text-shadow:none;color:#f0ffed;background:#285a5088;
+ border-radius:5px;max-width:100%;padding:2px 4px;overflow-wrap:anywhere;
+}
+#pc .desktop-game-mode.external{color:#fff2ca;background:#805420bb}
+#pc #desktopGames p{font-size:11px;line-height:1.4;margin:8px 0 0;color:#f1faf8;text-shadow:0 1px 3px #102638}

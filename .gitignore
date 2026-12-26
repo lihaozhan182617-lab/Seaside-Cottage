@@ -1,0 +1,10 @@
+Data/
+LocalMusic/
+runtime/electron.exe
+runtime/.r188-electron-*.zip
+runtime/.r188-electron-*.tmp
+.portable-builds/
+.portable-build-active
+.assembly-incomplete
+*.zip
+

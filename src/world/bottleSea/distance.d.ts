@@ -1,0 +1,1 @@
+export function distanceTo(mask: Uint8Array,nx:number,nz:number,target:number):Float32Array;

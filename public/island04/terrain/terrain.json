@@ -1,0 +1,147 @@
+{
+  "schema": "R188_04_terrain_v1",
+  "coordinate": {
+    "units": "metres",
+    "heightAxis": "Y",
+    "x": "east",
+    "z": "south",
+    "seaLevelY": 0,
+    "gridOrder": "row-major [z][x]",
+    "endianness": "little"
+  },
+  "near": {
+    "n": 1024,
+    "domainM": 72,
+    "cellM": 0.0703125,
+    "firstCenterXZ": [
+      -35.96484375,
+      -35.96484375
+    ],
+    "sdfSign": "positive land, negative sea"
+  },
+  "far": {
+    "n": 320,
+    "domainM": 320,
+    "cellM": 1,
+    "firstCenterXZ": [
+      -159.5,
+      -159.5
+    ],
+    "usesSameNearField": true
+  },
+  "mesh": {
+    "nearNodes": 513,
+    "nearFirstXZ": [
+      -36,
+      -36
+    ],
+    "nearStepM": 0.140625,
+    "nearNodeName": "Terrain_NearAuthored",
+    "farNodes": 321,
+    "farFirstXZ": [
+      -160,
+      -160
+    ],
+    "farStepM": 1,
+    "farNodeName": "Terrain_OuterBathymetry",
+    "farInnerOmittedExtentM": 36,
+    "seaProxyNode": "Canonical_SeaLevel_Proxy"
+  },
+  "measurements": {
+    "approvedAreaM2": 847.5485229492181,
+    "gridDryAreaM2": 847.513916015625,
+    "gridDrySdfAreaM2": 847.513916015625,
+    "borderTargetY": -2.2,
+    "boatFootprintDepthM": [
+      1.3577432855357117,
+      2.1431045340464405
+    ],
+    "deepSamplesM": [
+      [
+        29.491983408772825,
+        12.386046548037456,
+        -2.051653795459508
+      ],
+      [
+        35,
+        12.386046548037456,
+        -2.2
+      ],
+      [
+        50,
+        10,
+        -2.9998000480583626
+      ],
+      [
+        85,
+        7,
+        -14.309936785840126
+      ],
+      [
+        120,
+        2,
+        -25.372970407155208
+      ],
+      [
+        150,
+        -4,
+        -27.98178670961884
+      ]
+    ]
+  },
+  "files": {
+    "nearBed": {
+      "file": "near-bed.f32",
+      "bytes": 4194304,
+      "sha256": "9693a4a430305a79e1012b4bf57c3fd2cffc29d09fcea052509cac8c19a67add",
+      "minM": -2.2,
+      "maxM": 1.8388932895035457
+    },
+    "nearSdf": {
+      "file": "near-sdf.f32",
+      "bytes": 4194304,
+      "sha256": "df764c905d84c433f722e8c0a4cd924078aa6aa74ac157f90415869ab9e3840a",
+      "minM": -44.352597965431265,
+      "maxM": 12.84703747091228
+    },
+    "farBed": {
+      "file": "far-bed.f32",
+      "bytes": 409600,
+      "sha256": "27f7e38c1051e8ac3572729def685d85a21b42f64fdd3bc525987f12b8e89038",
+      "minM": -27.99999626542068,
+      "maxM": 1.8240932388674742
+    },
+    "nearMeshHeight": {
+      "file": "near-mesh-height.f32",
+      "bytes": 1052676,
+      "sha256": "35b962f32b8ebcf23ade505f4577e27037fcab3a2b574ccd7775896e81640c8c",
+      "minM": -2.2,
+      "maxM": 1.8390245987138931
+    },
+    "farMeshHeight": {
+      "file": "far-mesh-height.f32",
+      "bytes": 412164,
+      "sha256": "e1d1d05912eea76d3a6f7711ccd52b41fd31f2d9e0da5e03c234cbae711397af",
+      "minM": -27.99999999997002,
+      "maxM": 1.8131136860567598
+    },
+    "regionMask": {
+      "file": "near-regions.u8",
+      "bytes": 1048576,
+      "sha256": "463c95c5b523a215d7f16bdb366c63d9d8d2da85bdad5a81a7d79d1f9a429e09",
+      "ids": {
+        "0": "unused",
+        "1": "sea bed",
+        "2": "beach sand candidate",
+        "3": "upper land",
+        "4": "path reserve",
+        "5": "rock reserve",
+        "6": "house foundation reserve",
+        "7": "pier footprint"
+      },
+      "simulation": "not integrated; author data only"
+    }
+  },
+  "approvedLayout": "../design/layout-approved.json",
+  "seed": "analytic deterministic harmonics, no stochastic mutable state"
+}

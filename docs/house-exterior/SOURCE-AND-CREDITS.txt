@@ -1,0 +1,1 @@
+Exterior model, 3x 1m PBR texture families and source scripts: original project output generated locally for the owner. No external models/textures used. Original R188 34 room/door/glass and private reference photos read only, not copied into facade GLB. Khronos glTF Validator is a QA-only dependency (Apache-2.0, pinned 2.0.0-dev.3.10); no validator dependency used by runtime.

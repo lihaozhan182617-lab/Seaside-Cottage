@@ -1,0 +1,16 @@
+{
+  "name": "r188-island-studio-portable",
+  "version": "17.8.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "start": "..\\start.cmd"
+  },
+  "dependencies": {
+    "electron": "45.8.2",
+    "music-metadata": "13.7.0"
+  },
+  "type": "module",
+  "license": "UNLICENSED",
+  "description": "R188 Island production desktop host"
+}

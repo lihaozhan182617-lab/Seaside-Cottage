@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "grid": [
+    8,
+    6,
+    10
+  ],
+  "min": [
+    0.075,
+    0.07,
+    -4.115
+  ],
+  "max": [
+    3.125,
+    2.53,
+    -0.075
+  ],
+  "source": "30_ReferenceDetails.blend",
+  "sourceSHA256": "1ba3ad17a238ba76f72f19f63cc41e5744860464bd98c6be7a802a1c1eb26382",
+  "order": "variant, cell x fastest, six lobes +X/-X/+Y/-Y/+Z/-Z, RGB",
+  "directionThree": [
+    -0.113376185297966,
+    0.8626448512077332,
+    -0.49293991923332214
+  ],
+  "slatAngle": 1.0516502125483738,
+  "samples": 128,
+  "passes": [
+    {
+      "directCalibration": 0.3183097839355469,
+      "seconds": 2.286,
+      "outsideReferenceIrradiance": 1
+    },
+    {
+      "variant": 1,
+      "omittedDynamic": 503,
+      "retainedSlats": 26,
+      "samplesPerLobe": 1152,
+      "p05p50p95peak": [
+        0.0,
+        0.0021803650146407327,
+        0.01259794103147756,
+        0.10442538241340904
+      ],
+      "cap": 0.10442538241340904,
+      "seconds": 9.087
+    },
+    {
+      "variant": 2,
+      "omittedDynamic": 503,
+      "retainedSlats": 26,
+      "samplesPerLobe": 1152,
+      "p05p50p95peak": [
+        0.0,
+        0.001698623254375367,
+        0.009577340198163796,
+        0.08225518201380275
+      ],
+      "cap": 0.08225518201380275,
+      "seconds": 10.223
+    }
+  ],
+  "bytes": 34560,
+  "sha256": "2245b1d6e3f61cee1c3dc331910fe959cd494cafef6af062115a258c7f118b95",
+  "seconds": 23.16,
+  "blender": "5.3.1",
+  "method": "Cycles CPU diffuse INDIRECT ONLY, 4 bounces, actual geometry default slats, neutral sun energy=1, calibrated exterior white direct reference"
+}

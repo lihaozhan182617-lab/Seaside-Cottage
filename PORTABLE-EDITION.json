@@ -1,0 +1,70 @@
+{
+  "schema": "r188-portable-editable-v1",
+  "edition": "public",
+  "sourceAccepted": true,
+  "sourceVersionSHA256": "10b9990c92ff85ca1985ad972b53b222fb3c15e268856761cd07f162b3dc02bc",
+  "sourceMainSHA256": "ea8cf92d9e77ca609b34254b1f4a173923fcac237bfb6560eb93c513b9cd4eee",
+  "approvedMedia": {
+    "audio/room-foley/chair-in.ogg": "8146d22ab9d396e1ff08d7c31105269fb5bd77f02a63beb3328686945480105f",
+    "audio/room-foley/chair-out.ogg": "b42aaa70791e476bb55e52e7d72ddd97da89f42a6921716cb7f4a20138339228",
+    "audio/room-foley/drawer-close.ogg": "de208631a9fa77d4c66a0a0d469053cc04af6d51170dc128b5b797f0dd8d4dc1",
+    "audio/room-foley/drawer-open.ogg": "767c205f856b61583a3131f59ef9e4931ad95039c49500fc121b951ec7ff5134",
+    "audio/room-foley/key1.ogg": "dabafff986b6528f94e358be4a404b6e69b3ee278b70960a395a5cc03ea2c452",
+    "audio/room-foley/key2.ogg": "736dd63c91803677fef46a0ee5b772c9f31afd6a17743bbb8463687da9d201fb",
+    "audio/room-foley/key3.ogg": "a3080e024147cdac179c9af2c6d95010f435e0278ef57903555507fe23dd81ab",
+    "audio/room-foley/key4.ogg": "53705acd54d9e106eb96d6b115f507ac3e5f9d07476cc4b1615310a7e5f1c460",
+    "fishing-audio/bail_click.ogg": "42236eb210ce7a0cc54b28c13e5d5dd00e0782ecde3b3a61561a177bb0f5cabc",
+    "fishing-audio/fish_flop.ogg": "c1425bfbd966e387409f83c8c1aa16c8a553703957b24af46b4c863776eb0c87",
+    "fishing-audio/fish_splash.ogg": "7c3b51bdf54b08bd53364aceb603c19e6e6c7f961f9d8f7385fac65d269e5897",
+    "fishing-audio/line_out.ogg": "5fdf20746905ed2a1ca8a9dc2ca58cfa1e74762922413f6f0fa12bc1f5875409",
+    "fishing-audio/line_snap.ogg": "2a312b716065f7c676d56ed3b31b6ffef8194cbb00159337b2a65b9a998c860d",
+    "fishing-audio/line_strain.ogg": "4f7e9604609b4d2daed797d85894f0c1f68b0242f34c980e4687664686a965d1",
+    "fishing-audio/plop.ogg": "b648df37071652a2335aa34f3a73e03aeb3bd8201c26d65951ebac0779b6c6f7",
+    "fishing-audio/reel_drag.ogg": "e22d713852e49557b535b9e08cb35911a696935eb87e67ee7b1e9490d0ed3085",
+    "fishing-audio/reel_wind.ogg": "6783e26b193865bf0c143e61c0b1c63a18f554fd21e9ef6f4b9f5997fde0d61f",
+    "fishing-audio/rod_swish.ogg": "5637f21cc6d11e6e16f1806997267117bb34e0a190277f2569c5ba8f1f234184",
+    "marine-audio/boat_engine.ogg": "9ae124875c9290c1f3b57f5fe4504b640e0f131949ddc7f278b3725d616137d9",
+    "marine-audio/boat_lap.ogg": "90c0b619f22842e8625520e36d6da6cad6d3cf21ade49c36a77d03ddcbde9bb8",
+    "marine-audio/boat_rush.ogg": "c5ea66614be5bce2787ba4ee8478433c18fd3e80e7b2bafa5365664ecf72ca5e",
+    "marine-audio/hull_slap.ogg": "a0d74ee5d1dc174de4a2806090bfa4005999dfa9a038cb2067bd85f1ec1ef0f9"
+  },
+  "staticMirrors": [
+    {
+      "from": "src/studio/music/controller.js",
+      "to": "music/controller.js"
+    },
+    {
+      "from": "src/studio/music/default.svg",
+      "to": "music/default.svg"
+    },
+    {
+      "from": "src/studio/music/index.html",
+      "to": "music/index.html"
+    },
+    {
+      "from": "src/studio/music/style.css",
+      "to": "music/style.css"
+    },
+    {
+      "from": "src/studio/music/turntable.js",
+      "to": "music/turntable.js",
+      "transform": "standalone-turntable-v1"
+    },
+    {
+      "from": "src/studio/music/ui.js",
+      "to": "music/ui.js"
+    },
+    {
+      "from": "src/studio/music/locale.js",
+      "to": "music/locale.js"
+    },
+    {
+      "from": "src/studio/pc/desktop.css",
+      "to": "pc/desktop.css"
+    },
+    {
+      "from": "src/studio/pc/wall.svg",
+      "to": "pc/wall.svg"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "method": "Cycles DIFFUSE indirect-only, per illuminant neutral radiance basis, no world or movable props; RGBM linear",
+  "device": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+  ],
+  "samples": 96,
+  "indirectDenoise": "chart-local normalization / separable Gaussian sigma 2 texels",
+  "atlas": [
+    1024,
+    512
+  ],
+  "charts": 8,
+  "variantFrame": 1,
+  "staticReceivers": [
+    {
+      "name": "20 \u4e66\u684c \u00b7 \u53f0\u9762",
+      "chart": 0,
+      "min": [
+        0.014999985694885254,
+        2.1700000762939453,
+        0.7150000333786011
+      ],
+      "max": [
+        0.6349999904632568,
+        3.7699999809265137,
+        0.75
+      ]
+    },
+    {
+      "name": "22 \u7a97\u8fb9\u67dc \u00b7 \u7bb1\u67dc",
+      "chart": 1,
+      "min": [
+        0.015000000596046448,
+        3.7850000858306885,
+        0.0
+      ],
+      "max": [
+        0.4150000214576721,
+        4.164999961853027,
+        0.76500004529953
+      ]
+    }
+  ],
+  "maps": {
+    "window": {
+      "file": "window-1.png",
+      "range": 2.7575769424438477,
+      "watts": 220,
+      "validTexels": 497639,
+      "p05p50p95": [
+        0.0,
+        1.1105073690414429,
+        2.0444050550460813
+      ],
+      "peak": 3.000572443008423
+    },
+    "ceiling": {
+      "file": "ceiling-1.png",
+      "range": 1.370422601699829,
+      "watts": 105,
+      "validTexels": 497639,
+      "p05p50p95": [
+        0.0,
+        0.5986940264701843,
+        0.9913122415542598
+      ],
+      "peak": 1.4512875080108643
+    },
+    "bed": {
+      "file": "bed-1.png",
+      "range": 1.5596733093261719,
+      "watts": 35,
+      "validTexels": 497639,
+      "p05p50p95": [
+        0.0,
+        0.1390174776315689,
+        0.247690737247467
+      ],
+      "peak": 3.2650985717773438
+    },
+    "desk": {
+      "file": "desk-1.png",
+      "range": 3.3766825199127197,
+      "watts": 44,
+      "validTexels": 497639,
+      "p05p50p95": [
+        0.0,
+        0.22142274677753448,
+        0.8116184830665584
+      ],
+      "peak": 3.6670522689819336
+    }
+  }
+}

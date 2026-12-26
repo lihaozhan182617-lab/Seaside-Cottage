@@ -1,0 +1,317 @@
+[
+  {
+    "id": "wikipedia",
+    "name": "维基百科",
+    "url": "https://www.wikipedia.org/",
+    "desktop": false,
+    "domains": [
+      "wikipedia.org",
+      "wikimedia.org"
+    ],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": true,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": true,
+      "reportedSuccess": false,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "mdn",
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/zh-CN/",
+    "desktop": false,
+    "domains": [
+      "developer.mozilla.org"
+    ],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": true,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": true,
+      "reportedSuccess": false,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "threejs",
+    "name": "Three.js",
+    "url": "https://threejs.org/",
+    "desktop": false,
+    "domains": [
+      "threejs.org"
+    ],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": false,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": false,
+      "reportedSuccess": true,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "douyin",
+    "name": "抖音",
+    "url": "https://www.douyin.com/",
+    "desktop": true,
+    "desktopOrder": 7,
+    "domains": [
+      "douyin.com"
+    ],
+    "resourceDomains": [
+      "douyinpic.com",
+      "douyinvod.com",
+      "douyinstatic.com",
+      "byteimg.com",
+      "byteimg.net",
+      "bytetos.com",
+      "pstatp.com",
+      "bytecdn.cn"
+    ],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": false,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": false,
+      "reportedSuccess": true,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "bilibili",
+    "name": "哔哩哔哩",
+    "url": "https://www.bilibili.com/",
+    "desktop": true,
+    "desktopOrder": 0,
+    "domains": [
+      "bilibili.com",
+      "b23.tv"
+    ],
+    "resourceDomains": [
+      "hdslb.com",
+      "bilivideo.com",
+      "bilivideo.cn",
+      "biliapi.net",
+      "biliapi.com",
+      "biliimg.com"
+    ],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": false,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": false,
+      "reportedSuccess": true,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "xiaohongshu",
+    "name": "小红书",
+    "url": "https://www.xiaohongshu.com/explore",
+    "desktop": true,
+    "desktopOrder": 1,
+    "domains": [],
+    "exactDomains": [
+      "www.xiaohongshu.com"
+    ],
+    "exactResourceDomains": [],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": false,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": false,
+      "reportedSuccess": true,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "zhihu",
+    "name": "知乎",
+    "url": "https://www.zhihu.com/",
+    "desktop": true,
+    "desktopOrder": 2,
+    "domains": [],
+    "exactDomains": [
+      "www.zhihu.com"
+    ],
+    "exactResourceDomains": [],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": true,
+    "privacyScreenshotOmitted": true,
+    "domOnlyScreenshotUnavailable": false,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": true,
+      "privacyScreenshotOmitted": true,
+      "domOnlyScreenshotUnavailable": false,
+      "reportedSuccess": false,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "douban",
+    "name": "豆瓣",
+    "url": "https://www.douban.com/",
+    "desktop": true,
+    "desktopOrder": 3,
+    "domains": [],
+    "exactDomains": [
+      "www.douban.com"
+    ],
+    "exactResourceDomains": [],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": true,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": true,
+      "reportedSuccess": false,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "netease-cloud",
+    "name": "网易云音乐",
+    "url": "https://music.163.com/",
+    "desktop": true,
+    "desktopOrder": 4,
+    "domains": [],
+    "exactDomains": [
+      "music.163.com"
+    ],
+    "exactResourceDomains": [],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": false,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": false,
+      "reportedSuccess": true,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "doubao",
+    "name": "豆包",
+    "url": "https://www.doubao.com/chat/",
+    "desktop": true,
+    "desktopOrder": 5,
+    "domains": [],
+    "exactDomains": [
+      "www.doubao.com"
+    ],
+    "exactResourceDomains": [],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": false,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": false,
+      "reportedSuccess": true,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  },
+  {
+    "id": "baidu",
+    "name": "百度",
+    "url": "https://www.baidu.com/",
+    "desktop": true,
+    "desktopOrder": 8,
+    "domains": [],
+    "exactDomains": [
+      "www.baidu.com"
+    ],
+    "exactResourceDomains": [],
+    "status": "verified",
+    "openMode": "guest",
+    "requiresLogin": false,
+    "privacyScreenshotOmitted": false,
+    "domOnlyScreenshotUnavailable": false,
+    "verification": {
+      "success": true,
+      "method": "electron",
+      "requiresLogin": false,
+      "privacyScreenshotOmitted": false,
+      "domOnlyScreenshotUnavailable": false,
+      "reportedSuccess": true,
+      "entryOnly": false,
+      "playVerified": false,
+      "gameEntryVerified": false
+    }
+  }
+]

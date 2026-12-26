@@ -1,0 +1,136 @@
+{
+  "version": 29,
+  "method": "bounded channel quantization (normal 2/255, roughness 4/255, luminance 4/255; --full bypasses) then exact lossless WebP packed OpenGL tangent XY + linear roughness + normalized high-pass linear diffuse luminance. No AO, no scan hue replacement, no new geometry.",
+  "encoding": {
+    "normalXY": "R,G linear signed encoded (value*2-1); Z reconstructed positive",
+    "roughness": "B linear, centered around measured mean for existing authored finish",
+    "luminance": "A linear; center 0.85, scale 0.12, no AO; original sRGB diffuse decoded offline",
+    "textureColorSpace": "NoColorSpace",
+    "textureSampling": "repeat, trilinear mipmap, anisotropic; normal slope clamp"
+  },
+  "assets": {
+    "velour_velvet": {
+      "file": "velour_velvet.webp",
+      "bytes": 7508050,
+      "sha256": "ea21950d89fc6205eb458c220a4124f4c7fd16ca713601aedf6e42044a7df747",
+      "tileMeters": [
+        0.28422817052147237,
+        0.273499995470047
+      ],
+      "resolution": [
+        2048,
+        2048
+      ],
+      "roughMean": 0.726162,
+      "roughStd": 0.104199,
+      "normalSlopeRms": 0.05337591841816902,
+      "memoryWithMips": 22369621,
+      "sourcePage": "https://polyhaven.com/a/velour_velvet",
+      "license": "https://polyhaven.com/license",
+      "provider": "Poly Haven"
+    },
+    "stretch_poplin": {
+      "file": "stretch_poplin.webp",
+      "bytes": 3897522,
+      "sha256": "778777f7b2d9df6b0e5e1782255e36f34cfe51f957b0f907af866b7c49d34361",
+      "tileMeters": [
+        0.2910233241569048,
+        0.2808000147342682
+      ],
+      "resolution": [
+        1536,
+        1536
+      ],
+      "roughMean": 0.808144,
+      "roughStd": 0.04588,
+      "normalSlopeRms": 0.06051011011004448,
+      "memoryWithMips": 12582912,
+      "sourcePage": "https://polyhaven.com/a/stretch_poplin",
+      "license": "https://polyhaven.com/license",
+      "provider": "Poly Haven"
+    },
+    "rough_linen": {
+      "file": "rough_linen.webp",
+      "bytes": 9742996,
+      "sha256": "523a9348c41c2e89e89f1468d191ea1bbf9fda379724e071e21d50bdb63d3081",
+      "tileMeters": [
+        0.2707081392676629,
+        0.27129998803138733
+      ],
+      "resolution": [
+        2048,
+        2048
+      ],
+      "roughMean": 0.717704,
+      "roughStd": 0.141413,
+      "normalSlopeRms": 0.11762503534555435,
+      "memoryWithMips": 22369621,
+      "sourcePage": "https://polyhaven.com/a/rough_linen",
+      "license": "https://polyhaven.com/license",
+      "provider": "Poly Haven"
+    },
+    "Carpet015": {
+      "file": "Carpet015.webp",
+      "bytes": 4891234,
+      "sha256": "11eff845a768d1c7d640b3ddbf20c1ce09625969e450ce77a8a0ffb1ad7553fe",
+      "tileMeters": [
+        0.4,
+        0.4
+      ],
+      "resolution": [
+        1536,
+        1536
+      ],
+      "roughMean": 0.69284,
+      "roughStd": 0.053034,
+      "normalSlopeRms": 0.24218116700649261,
+      "memoryWithMips": 12582912,
+      "sourcePage": "https://ambientcg.com/a/Carpet015",
+      "license": "https://docs.ambientcg.com/license/",
+      "provider": "ambientCG"
+    },
+    "oak_wood_planks": {
+      "file": "oak_wood_planks.webp",
+      "bytes": 1108140,
+      "sha256": "920646faad758c74f9c0761b66611fa221c4450c4d22b5aec806a08fc64f1a49",
+      "tileMeters": [
+        1.2000000476837158,
+        1.2000000476837158
+      ],
+      "resolution": [
+        1024,
+        1024
+      ],
+      "roughMean": 0.442302,
+      "roughStd": 0.069085,
+      "normalSlopeRms": 0.008046431466937065,
+      "memoryWithMips": 5592405,
+      "sourcePage": "https://polyhaven.com/a/oak_wood_planks",
+      "license": "https://polyhaven.com/license",
+      "provider": "Poly Haven"
+    },
+    "white_plaster_02": {
+      "file": "white_plaster_02.webp",
+      "bytes": 1966060,
+      "sha256": "35aace6b2687ce5bf5e8e3b9c0953837dfd1dfddf2b1413171e865e9c7e1fcee",
+      "tileMeters": [
+        1.0,
+        1.0
+      ],
+      "resolution": [
+        1024,
+        1024
+      ],
+      "roughMean": 0.907068,
+      "roughStd": 0.025793,
+      "normalSlopeRms": 0.09088323265314102,
+      "memoryWithMips": 5592405,
+      "sourcePage": "https://polyhaven.com/a/white_plaster_02",
+      "license": "https://polyhaven.com/license",
+      "provider": "Poly Haven"
+    }
+  },
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "bytes": 29114002,
+  "textureBytesWithMips": 81089876
+}

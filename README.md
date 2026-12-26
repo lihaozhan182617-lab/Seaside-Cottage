@@ -1,17 +1,41 @@
-# R188 Island
+# R188 Island · 可编辑完整项目 / Windows 运行版
+R188 Island 是第一人称 3D 海岛和房间体验，使用同一个 WebGPU 世界、Swash 真实水沙物理、Bottle Sea 海面视觉和 Tidewater 船艇浮力/钓鱼系统。
 
-探索海岛、沙滩和房间的第一人称 3D 体验。Swash 水沙物理、Bottle Sea 海面视觉、Tidewater 船与钓鱼，配合虚拟电脑、唱片机、中英文切换和 F6 存档。
+## 直接开始
+- Windows 10/11 x64；建议较新显卡驱动、支持 WebGPU 的 GPU、充足内存与硬盘空间。
+- 在 GitHub 点击 Code → Download ZIP，完整解压整个仓库（或使用 git clone），双击根目录 start.cmd 或 开始游戏.cmd。不要从压缩预览运行，也不要只复制一个启动文件。
+- 仓库保留完整源码、预编译 dist、固定依赖及 Electron 其余 72 个运行文件；唯一未存入 Git 的大文件为 electron.exe。首次启动需联网从 Electron 官方固定版本 45.8.2 ZIP 下载，校验 ZIP 和 exe 的 SHA256 后仅补齐 exe。之后可离线运行本地工程，无需另装 Node.js 或 Blender；网站和网页游戏仍需网络。
+- 如果 Windows SmartScreen 提示，应先确认文件来自你信任的 R188 Island 发布者及相符 SHA；不要关闭安全保护。
 
-## 下载 / Download
+## 海岛体验
+- 默认简体中文；在游戏设置选择「中文 / English」，自己的游戏UI与实物告示牌跟随语言，第三方网站、网页游戏、歌曲名称与艺术家保持原样。
+- 从房间开门走到主沙滩，路边有木制双面告示牌，可近距离查看工具和常用操作。球、铲、桶为场景中的实体，正常靠近并对准，使用 E/左键拾取，无需先按数字选择；动作参考牌面与即时提示。
+- 岸边沿木板按提示登船；船低速靠稳后从甲板按 Q/点击码头离船。若落水，先普通游回码头旁的沙滩，再沿木板登船（真实退岸、恢复步行、重新登离 49/49 通过）。直接在狭缝水中按 E 攀回船上未独立实测成功，不承诺此路径，也不要强行挤进船与木板之间。
+- 房间 E/短左键可操作家具、书、惊喜礼物；瞄准显示器或 Shift+E 进入虚拟电脑，Shift+M 打开音乐界面。F6 世界存档、Y/N 钓鱼相关；更多按键以实际游戏内提示为准。
+- 默认暂停音乐。项目不包含他人的私人歌曲或再发行授权不明确的音轨；将你**有权使用**的音频放入本目录的 `LocalMusic` 文件夹，重启加载。空库可正常打开播放器，不扫描桌面，不自动播放。
+- 虚拟电脑保留 11 个网站与 5 个游戏的官方入口，普通网站从原虚拟浏览器标签打开；Minecraft Classic、Dustwake、Rimefall、Rolling Start 在隔离游戏窗口打开；Townscaper 从发行商官方页面由系统浏览器打开。游戏速度、站点可达、登陆与地区限制取决于实际网络和运营方，不绕过验证，不复制游戏/网站。
+- 每台电脑独立设置、网页会话、音乐文件、钓鱼记录和 F6 存档；原用户数据不随项目分发。
 
-前往 [Releases](https://github.com/lihaozhan182617-lab/R188-Island/releases)，选择 `R188-Island-17U8-Windows-Full-Source.zip`（发布后可见）。完整解压后双击 `开始游戏.cmd` 或 `start.cmd`。
+## 编辑与重新构建
+- `src/`：可编辑 TypeScript/JavaScript、WGSL 与场景/交互源。
+- `public/`：项目实际需要的静态资源与逻辑路径，含可编辑/替换的模型、材质、声音与界面。
+- `studio-host/`：Electron 宿主、本地安全服务及虚拟电脑。
+- `dist/`：已构建运行版；通常无需先构建即可直接启动。
+- `node_modules/` 及宿主依赖：固定开发依赖与运行环境；`package.json`、锁文件、TypeScript/Vite配置保留。
+- 编辑源码后，关闭游戏再双击 `build.cmd` 重新构建。详见同目录的 `BUILD.md`（以最终实际验证的构建脚本为准）。
+- 工程包含实际运行所需资源和可编辑程序源码，不包含不必要的历史版本、原始私人素材、历史工程备份、QA原始截图或机器账号。
 
-Windows 10/11 x64、兼容 WebGPU 的 GPU。内置 Electron、Node 及运行依赖，不需要单独安装 Node.js 或 Blender。ZIP 包含可编辑源码、资源及运行版，运行 `build.cmd` 可重建。
+## 授权与来源
+Swash、Tidewater、Bottle Sea 与其他依赖遵循各自上游许可；Matsynth试验相关受 MPL-2.0 约束的源码/修改和说明随包提供。请查阅 `THIRD_PARTY_NOTICES.md` 与许可证目录。公开上传运行文件与可编辑源码不自动授予所有用户原创部分统一的开源许可；未经另行授权，不代表可以转售或任意再发行。
 
-公开版仅含经筛选的分发资源；个人歌曲、视频、账号、浏览器数据与存档不包含在内。音乐默认不播放，可将自己有权使用的音乐加入 `LocalMusic`。
+## 关于 GitHub 公开版
+GitHub 提供原始工程目录，不另设下载包 Release；请使用 Code → Download ZIP 或 git clone。为尊重第三方权利，公开版网站和游戏使用原创中性几何卡片及文字，不附带原网站品牌图或第三方游戏截图。项目作者提供的私人礼物视频不纳入公开包；玩家开礼物时会显示原创2D星星动画、一次弹出、闲置眨眼、放回中断，与朋友版共享同一交互逻辑。两版均不包含原用户私人歌曲与真实存档/账户。
 
-完整操作说明与第三方许可证位于 ZIP 内。网站和小游戏的可用性取决于网络和设备。水中直接登船未验证，建议退回沙滩、沿木板上船。
+> Windows x64 完整可编辑工程；完整解压或 clone 后首次联网引导安装官方 Electron exe，之后本地运行和构建无需系统 Node.js 或 Blender。Data/LocalMusic 为独立目录，不包含真实用户资料；音乐库默认空，没有 LocalMusic 文件夹可新建同名文件夹，放入合法音频后重启，不自动播放。
 
----
+### 首次启动与离线引导
+首次引导只接受固定 Electron 45.8.2 官方归档，校验 SHA256 失败或现有 exe 不匹配会明确停止，不覆盖原文件。可在命令提示符执行 start.cmd --check-runtime，只补齐并检查内置 Node 版本，不开启游戏。若已通过其他方式取得同一官方 ZIP，可设置 R188_ELECTRON_ARCHIVE 为该文件的绝对路径再启动；同样需要通过固定 SHA256 校验。不要关闭系统安全策略。
 
-Download the full-source Windows ZIP from Releases when published. Extract all files, then double-click `start.cmd`. Windows 10/11 x64 with a WebGPU-compatible GPU; bundled Electron, Node and dependencies. The public build excludes private media and saved data.
+> 建议解压到较短的可写普通路径。如果浏览器下载的 ZIP 带有 Windows 下载标记，系统可能按 RemoteSigned 策略拦截脚本。核实仓库与校验值、确认信任后，可在 ZIP 的文件属性中解除该归档的下载标记再重新解压，或直接使用 git clone。不要改变 Windows 的全局执行策略。
+
+> 启动脚本仅为这一次本地 PowerShell 子进程指定 RemoteSigned，以运行已核验的本项目本地引导脚本；不改变机器/用户的执行策略，不使用 Bypass，不覆盖组策略。首次下载官方固定 Electron 可能耗时数分钟。

@@ -1,0 +1,25 @@
+{
+  "name": "r188-island-editable",
+  "version": "17.8.0",
+  "private": true,
+  "type": "module",
+  "description": "R188 Island editable WebGPU project; upstream components retain their stated licenses",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "build.cmd",
+    "start": "start.cmd",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "0.188.0",
+    "@webgpu/types": "^0.1.74",
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

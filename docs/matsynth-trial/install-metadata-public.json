@@ -1,0 +1,84 @@
+{
+  "state": "Original install receipt state: installed-unverified",
+  "bakeRun": "matsynth-bake-20261226a",
+  "sourceReportSHA256": "5f4de8ad737fcda8ea193f96c7ef4b87f10529bbacfbe46f47ff26e7d5b1363e",
+  "meta": {
+    "schema": "r188-matsynth-trial-v1",
+    "upstreamCommit": "43de6b6ff9ce85756360b4a750c2d28e41ec39f0",
+    "sourceReportSHA256": "5f4de8ad737fcda8ea193f96c7ef4b87f10529bbacfbe46f47ff26e7d5b1363e",
+    "rock": {
+      "width": 512,
+      "height": 512,
+      "spanM": 0.25,
+      "meanLinear": [
+        0.3767701158959085,
+        0.29985934878357057,
+        0.2159526763196027
+      ],
+      "albedoSHA256": "250d8dbeafed04be0760b22efe52abba63cee60c643515b6114b1f6d289c5559",
+      "normalRoughSHA256": "3cd93521a356d5078efe29a7ed40d7ce2783eb46fb3f02ea9bf5307a5c82e261",
+      "heightM": {
+        "min": -0.005599748343229294,
+        "max": 0.005521243438124657,
+        "scale": 0.01112099178135395,
+        "bias": -0.005599748343229294,
+        "format": "gray16 normalized; physical metre evidence is original raw F32"
+      },
+      "heightSHA256": "5c38942a7b3b3f24cf9833ea4b5902d43bfe87c6fc5f029eed9b3996c5febda9",
+      "kind": "official SOLID_STONE WGSL (not Rust Rock Face preset)",
+      "rawEvidenceSHA256": "499c7511271ffaa1c09edcafe3610bb907e62d4ebf7fa6e3d5914f4989a85302"
+    },
+    "sand": {
+      "width": 512,
+      "height": 512,
+      "spanM": 0.4,
+      "meanLinear": [
+        0.12991477943694463,
+        0.09924902908130662,
+        0.06498760573085605
+      ],
+      "albedoSHA256": "463a9f417dfa831fe1f5d51c89784717b6fa552510a5a2aeed5a27c54c369083",
+      "normalRoughSHA256": "75bbf7a9ba7efb05ea55cfe7f810abc1731a65aec77008976d7798f6d3e6caea",
+      "heightM": {
+        "min": -0.0011932539055123925,
+        "max": 0.008225245401263237,
+        "scale": 0.00941849930677563,
+        "bias": -0.0011932539055123925,
+        "format": "gray16 normalized; physical metre evidence is original raw F32"
+      },
+      "heightSHA256": "919a474825067733922e7403493b99693b4ed49423703b777d001c76284433fa",
+      "kind": "official EARTH_SANDY WGSL (not Rust sand_01)",
+      "rawEvidenceSHA256": "dbe95ee4a1f92f355b941478d6c9c6ccfb88e8a4430d473aaa235bd08dd889aa"
+    },
+    "noDisplacement": true,
+    "visualOnly": true
+  },
+  "metadataSHA256": "753dc45dda47c822540551642d15956d9f0058a7237deaec9f09978de938e173",
+  "rows": [
+    {
+      "rel": "dist/assets/matsynth-trial/rock_albedo.png",
+      "before": null,
+      "after": "250d8dbeafed04be0760b22efe52abba63cee60c643515b6114b1f6d289c5559",
+      "bytes": 287480
+    },
+    {
+      "rel": "dist/assets/matsynth-trial/rock_normal_rough.png",
+      "before": null,
+      "after": "3cd93521a356d5078efe29a7ed40d7ce2783eb46fb3f02ea9bf5307a5c82e261",
+      "bytes": 711105
+    },
+    {
+      "rel": "dist/assets/matsynth-trial/sand_albedo.png",
+      "before": null,
+      "after": "463a9f417dfa831fe1f5d51c89784717b6fa552510a5a2aeed5a27c54c369083",
+      "bytes": 402183
+    },
+    {
+      "rel": "dist/assets/matsynth-trial/sand_normal_rough.png",
+      "before": null,
+      "after": "75bbf7a9ba7efb05ea55cfe7f810abc1731a65aec77008976d7798f6d3e6caea",
+      "bytes": 834806
+    }
+  ],
+  "note": "Anonymous selected installation fields; historical installed-unverified stage only, not a current test claim."
+}
